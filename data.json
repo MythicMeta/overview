@@ -218,8 +218,8 @@
       "remote_images": "ghcr.io/mythicagents/apfell:v0.0.2.5",
       "category": "Agent",
       "clones": {
-        "count": 221,
-        "uniques": 102
+        "count": 238,
+        "uniques": 116
       }
     },
     {
@@ -703,8 +703,8 @@
       "remote_images": "ghcr.io/mythicagents/athena:v2.2.4",
       "category": "Agent",
       "clones": {
-        "count": 363,
-        "uniques": 167
+        "count": 345,
+        "uniques": 172
       }
     },
     {
@@ -927,8 +927,8 @@
       "remote_images": "ghcr.io/mythicagents/freyja:v0.0.1.00",
       "category": "Agent",
       "clones": {
-        "count": 42,
-        "uniques": 25
+        "count": 44,
+        "uniques": 27
       }
     },
     {
@@ -1102,8 +1102,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 25,
-        "uniques": 23
+        "count": 28,
+        "uniques": 26
       }
     },
     {
@@ -1283,8 +1283,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 28,
-        "uniques": 25
+        "count": 29,
+        "uniques": 26
       }
     },
     {
@@ -1458,8 +1458,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 180,
-        "uniques": 128
+        "count": 173,
+        "uniques": 124
       }
     },
     {
@@ -1707,8 +1707,8 @@
       "remote_images": "ghcr.io/mythicagents/merlin:v2.5.1",
       "category": "Agent",
       "clones": {
-        "count": 246,
-        "uniques": 116
+        "count": 257,
+        "uniques": 128
       }
     },
     {
@@ -2335,8 +2335,8 @@
       "remote_images": "ghcr.io/mythicagents/thanatos:latest",
       "category": "Agent",
       "clones": {
-        "count": 230,
-        "uniques": 128
+        "count": 252,
+        "uniques": 140
       }
     },
     {
@@ -2510,8 +2510,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 16,
-        "uniques": 16
+        "count": 19,
+        "uniques": 19
       }
     },
     {
@@ -2697,8 +2697,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 47,
-        "uniques": 38
+        "count": 48,
+        "uniques": 39
       }
     },
     {
@@ -2878,8 +2878,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 21,
-        "uniques": 21
+        "count": 23,
+        "uniques": 23
       }
     },
     {
@@ -3268,8 +3268,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 27,
-        "uniques": 23
+        "count": 28,
+        "uniques": 24
       }
     },
     {
@@ -3669,7 +3669,7 @@
       "category": "Agent",
       "clones": {
         "count": 83,
-        "uniques": 40
+        "uniques": 42
       }
     },
     {
@@ -4238,8 +4238,8 @@
       "remote_images": "ghcr.io/mythicagents/xenon:latest",
       "category": "Agent",
       "clones": {
-        "count": 273,
-        "uniques": 137
+        "count": 286,
+        "uniques": 141
       }
     },
     {
@@ -4486,13 +4486,13 @@
       "deployments_url": "https://api.github.com/repos/MythicAgents/sage/deployments",
       "created_at": "2025-04-03T20:56:26Z",
       "updated_at": "2026-12-03T18:43:32Z",
-      "pushed_at": "2026-12-06T03:52:26Z",
+      "pushed_at": "2026-12-07T03:26:07Z",
       "git_url": "git://github.com/MythicAgents/sage.git",
       "ssh_url": "git@github.com:MythicAgents/sage.git",
       "clone_url": "https://github.com/MythicAgents/sage.git",
       "svn_url": "https://github.com/MythicAgents/sage",
       "homepage": "",
-      "size": 21622,
+      "size": 22010,
       "stargazers_count": 57,
       "watchers_count": 57,
       "language": "Python",
@@ -4595,8 +4595,8 @@
       "subscribers_count": 4,
       "latest": {
         "branch": "dev",
-        "commit_message": "Read the re-collected ledger row in the live check's collect...",
-        "commit_date": 1796525888.0,
+        "commit_message": "Authorize a chat's model change as the operator who sent it\n...",
+        "commit_date": 1796612738.0,
         "icon": "https://raw.githubusercontent.com/MythicAgents/sage/dev/agent_icons/sage.svg"
       },
       "metadata": {
@@ -4989,8 +4989,8 @@
       "remote_images": "ghcr.io/mythicagents/sliver:sliverapi.v0.0.0.16\nghcr.io/mythicagents/sliver:sliverimplant.v0.0.0.16",
       "category": "ExternalAgent",
       "clones": {
-        "count": 69,
-        "uniques": 29
+        "count": 70,
+        "uniques": 30
       }
     },
     {
@@ -5194,8 +5194,8 @@
       "remote_images": "ghcr.io/mythicagents/forge:v0.0.1.9",
       "category": "CommandAugmentation",
       "clones": {
-        "count": 237,
-        "uniques": 121
+        "count": 240,
+        "uniques": 126
       }
     },
     {
@@ -5397,8 +5397,8 @@
       "remote_images": "ghcr.io/mythicagents/bloodhound:v0.0.0.3",
       "category": "Service",
       "clones": {
-        "count": 29,
-        "uniques": 27
+        "count": 28,
+        "uniques": 26
       }
     },
     {
@@ -5600,8 +5600,8 @@
       "remote_images": "ghcr.io/mythicagents/ghostwriter:v0.0.0.5",
       "category": "Service",
       "clones": {
-        "count": 74,
-        "uniques": 44
+        "count": 79,
+        "uniques": 49
       }
     },
     {
@@ -5984,8 +5984,8 @@
       "remote_images": "ghcr.io/mythicagents/hydra:v0.0.1",
       "category": "Eventing",
       "clones": {
-        "count": 30,
-        "uniques": 24
+        "count": 31,
+        "uniques": 25
       }
     },
     {
@@ -6182,8 +6182,8 @@
       "remote_images": "ghcr.io/mythicagents/service_wrapper:v0.0.5",
       "category": "Wrapper",
       "clones": {
-        "count": 121,
-        "uniques": 77
+        "count": 98,
+        "uniques": 54
       }
     },
     {
@@ -6357,8 +6357,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 34,
-        "uniques": 27
+        "count": 38,
+        "uniques": 31
       }
     },
     {
@@ -6538,8 +6538,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 10,
-        "uniques": 10
+        "count": 9,
+        "uniques": 9
       }
     },
     {
@@ -7124,8 +7124,8 @@
       "remote_images": "ghcr.io/mythicagents/woopsie:v0.0.8",
       "category": "Agent",
       "clones": {
-        "count": 24,
-        "uniques": 16
+        "count": 28,
+        "uniques": 20
       }
     },
     {
@@ -9206,8 +9206,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 80,
-        "uniques": 35
+        "count": 76,
+        "uniques": 33
       }
     },
     {
@@ -9724,13 +9724,13 @@
       "deployments_url": "https://api.github.com/repos/Whispergate/Ariadne/deployments",
       "created_at": "2026-09-12T10:25:45Z",
       "updated_at": "2026-12-03T17:03:48Z",
-      "pushed_at": "2026-09-14T07:05:54Z",
+      "pushed_at": "2026-12-06T11:52:49Z",
       "git_url": "git://github.com/Whispergate/Ariadne.git",
       "ssh_url": "git@github.com:Whispergate/Ariadne.git",
       "clone_url": "https://github.com/Whispergate/Ariadne.git",
       "svn_url": "https://github.com/Whispergate/Ariadne",
       "homepage": null,
-      "size": 5100,
+      "size": 5103,
       "stargazers_count": 10,
       "watchers_count": 10,
       "language": "ASP.NET",
@@ -9744,7 +9744,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "license": {
         "key": "bsd-2-clause",
         "name": "BSD 2-Clause \"Simplified\" License",
@@ -9760,7 +9760,7 @@
       "topics": [],
       "visibility": "public",
       "forks": 1,
-      "open_issues": 1,
+      "open_issues": 0,
       "watchers": 10,
       "default_branch": "main",
       "permissions": {
@@ -9796,8 +9796,8 @@
       "subscribers_count": 0,
       "latest": {
         "branch": "main",
-        "commit_message": "Fixed bug in execute_assembly command",
-        "commit_date": 1789369538.0,
+        "commit_message": "Merge pull request #1 from boto-exe/Mythic-v4.0.0\n\nMythic v4...",
+        "commit_date": 1796557968.0,
         "icon": "https://raw.githubusercontent.com/Whispergate/Ariadne/main/agent_icons/ariadne.png"
       },
       "metadata": {
@@ -10947,8 +10947,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/smb:v0.1.1",
       "clones": {
-        "count": 261,
-        "uniques": 151
+        "count": 259,
+        "uniques": 150
       }
     },
     {
@@ -11295,8 +11295,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/websocket:v0.0.3.1",
       "clones": {
-        "count": 245,
-        "uniques": 145
+        "count": 251,
+        "uniques": 148
       }
     },
     {
@@ -11469,8 +11469,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 17,
-        "uniques": 16
+        "count": 18,
+        "uniques": 17
       }
     },
     {
@@ -11817,7 +11817,7 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/dynamichttp:v0.0.1.6",
       "clones": {
-        "count": 42,
+        "count": 41,
         "uniques": 35
       }
     },
@@ -11991,8 +11991,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 50,
-        "uniques": 42
+        "count": 48,
+        "uniques": 40
       }
     },
     {
@@ -12165,8 +12165,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/httpx:v0.0.0.20",
       "clones": {
-        "count": 355,
-        "uniques": 239
+        "count": 354,
+        "uniques": 237
       }
     },
     {
@@ -12345,8 +12345,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 47,
-        "uniques": 39
+        "count": 48,
+        "uniques": 40
       }
     },
     {
@@ -12519,8 +12519,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 41,
-        "uniques": 34
+        "count": 51,
+        "uniques": 42
       }
     },
     {
@@ -12699,8 +12699,8 @@
       "category": "Webhook",
       "remote_images": "ghcr.io/mythicc2profiles/basic_webhook:v0.0.14",
       "clones": {
-        "count": 59,
-        "uniques": 54
+        "count": 65,
+        "uniques": 58
       }
     },
     {
@@ -12879,8 +12879,8 @@
       "category": "Logger",
       "remote_images": "ghcr.io/mythicc2profiles/basic_logger:v0.0.8",
       "clones": {
-        "count": 125,
-        "uniques": 103
+        "count": 115,
+        "uniques": 102
       }
     },
     {
@@ -13059,8 +13059,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/basic_auth_providers:v0.0.4",
       "clones": {
-        "count": 32,
-        "uniques": 30
+        "count": 33,
+        "uniques": 31
       }
     },
     {
@@ -13239,8 +13239,8 @@
       "category": "Browser",
       "remote_images": "ghcr.io/mythicc2profiles/registry_browser:v0.0.1.1",
       "clones": {
-        "count": 23,
-        "uniques": 19
+        "count": 25,
+        "uniques": 21
       }
     },
     {
@@ -13413,8 +13413,8 @@
       "category": "Browser",
       "remote_images": "ghcr.io/mythicc2profiles/ldap_browser:v0.0.2",
       "clones": {
-        "count": 25,
-        "uniques": 19
+        "count": 27,
+        "uniques": 21
       }
     },
     {
@@ -14021,8 +14021,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/oidc_auth_provider:v0.0.1",
       "clones": {
-        "count": 9,
-        "uniques": 7
+        "count": 8,
+        "uniques": 6
       }
     },
     {
