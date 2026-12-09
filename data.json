@@ -126,6 +126,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -147,23 +164,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 24,
       "subscribers_count": 7,
@@ -218,8 +218,8 @@
       "remote_images": "ghcr.io/mythicagents/apfell:v0.0.2.5",
       "category": "Agent",
       "clones": {
-        "count": 274,
-        "uniques": 123
+        "count": 286,
+        "uniques": 126
       }
     },
     {
@@ -348,6 +348,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -369,23 +386,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 128,
       "subscribers_count": 18,
@@ -458,8 +458,8 @@
       "remote_images": "ghcr.io/mythicagents/apollo:v0.0.1.22",
       "category": "Agent",
       "clones": {
-        "count": 1238,
-        "uniques": 605
+        "count": 1204,
+        "uniques": 624
       }
     },
     {
@@ -588,6 +588,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -609,23 +626,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 50,
       "subscribers_count": 4,
@@ -703,8 +703,8 @@
       "remote_images": "ghcr.io/mythicagents/athena:v2.2.4",
       "category": "Agent",
       "clones": {
-        "count": 351,
-        "uniques": 169
+        "count": 370,
+        "uniques": 173
       }
     },
     {
@@ -827,6 +827,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -848,23 +865,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 12,
       "subscribers_count": 3,
@@ -927,8 +927,8 @@
       "remote_images": "ghcr.io/mythicagents/freyja:v0.0.1.00",
       "category": "Agent",
       "clones": {
-        "count": 45,
-        "uniques": 28
+        "count": 59,
+        "uniques": 34
       }
     },
     {
@@ -1051,6 +1051,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -1073,23 +1090,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 19,
       "subscribers_count": 7,
       "latest": {
@@ -1102,8 +1102,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 26,
-        "uniques": 24
+        "count": 32,
+        "uniques": 23
       }
     },
     {
@@ -1232,6 +1232,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -1254,23 +1271,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 10,
       "subscribers_count": 5,
       "latest": {
@@ -1283,8 +1283,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 35,
-        "uniques": 25
+        "count": 45,
+        "uniques": 27
       }
     },
     {
@@ -1355,7 +1355,7 @@
       "releases_url": "https://api.github.com/repos/MythicAgents/Medusa/releases{/id}",
       "deployments_url": "https://api.github.com/repos/MythicAgents/Medusa/deployments",
       "created_at": "2021-07-15T10:05:23Z",
-      "updated_at": "2026-11-28T12:01:43Z",
+      "updated_at": "2026-12-08T13:29:21Z",
       "pushed_at": "2026-10-21T19:56:40Z",
       "git_url": "git://github.com/MythicAgents/Medusa.git",
       "ssh_url": "git@github.com:MythicAgents/Medusa.git",
@@ -1363,8 +1363,8 @@
       "svn_url": "https://github.com/MythicAgents/Medusa",
       "homepage": "",
       "size": 2212,
-      "stargazers_count": 214,
-      "watchers_count": 214,
+      "stargazers_count": 215,
+      "watchers_count": 215,
       "language": "Python",
       "has_issues": true,
       "has_projects": true,
@@ -1387,7 +1387,7 @@
       "visibility": "public",
       "forks": 52,
       "open_issues": 10,
-      "watchers": 214,
+      "watchers": 215,
       "default_branch": "main",
       "permissions": {
         "admin": true,
@@ -1407,6 +1407,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -1429,23 +1446,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 52,
       "subscribers_count": 9,
       "latest": {
@@ -1458,8 +1458,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 211,
-        "uniques": 135
+        "count": 224,
+        "uniques": 141
       }
     },
     {
@@ -1588,28 +1588,6 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
-      "custom_properties": {},
-      "organization": {
-        "login": "MythicAgents",
-        "id": 73145583,
-        "node_id": "MDEyOk9yZ2FuaXphdGlvbjczMTQ1NTgz",
-        "avatar_url": "https://avatars.githubusercontent.com/u/73145583?v=4",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/MythicAgents",
-        "html_url": "https://github.com/MythicAgents",
-        "followers_url": "https://api.github.com/users/MythicAgents/followers",
-        "following_url": "https://api.github.com/users/MythicAgents/following{/other_user}",
-        "gists_url": "https://api.github.com/users/MythicAgents/gists{/gist_id}",
-        "starred_url": "https://api.github.com/users/MythicAgents/starred{/owner}{/repo}",
-        "subscriptions_url": "https://api.github.com/users/MythicAgents/subscriptions",
-        "organizations_url": "https://api.github.com/users/MythicAgents/orgs",
-        "repos_url": "https://api.github.com/users/MythicAgents/repos",
-        "events_url": "https://api.github.com/users/MythicAgents/events{/privacy}",
-        "received_events_url": "https://api.github.com/users/MythicAgents/received_events",
-        "type": "Organization",
-        "user_view_type": "public",
-        "site_admin": false
-      },
       "security_and_analysis": {
         "secret_scanning": {
           "status": "enabled"
@@ -1635,6 +1613,28 @@
         "secret_scanning_delegated_bypass": {
           "status": "disabled"
         }
+      },
+      "custom_properties": {},
+      "organization": {
+        "login": "MythicAgents",
+        "id": 73145583,
+        "node_id": "MDEyOk9yZ2FuaXphdGlvbjczMTQ1NTgz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/73145583?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MythicAgents",
+        "html_url": "https://github.com/MythicAgents",
+        "followers_url": "https://api.github.com/users/MythicAgents/followers",
+        "following_url": "https://api.github.com/users/MythicAgents/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MythicAgents/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MythicAgents/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MythicAgents/subscriptions",
+        "organizations_url": "https://api.github.com/users/MythicAgents/orgs",
+        "repos_url": "https://api.github.com/users/MythicAgents/repos",
+        "events_url": "https://api.github.com/users/MythicAgents/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MythicAgents/received_events",
+        "type": "Organization",
+        "user_view_type": "public",
+        "site_admin": false
       },
       "network_count": 19,
       "subscribers_count": 5,
@@ -1707,8 +1707,8 @@
       "remote_images": "ghcr.io/mythicagents/merlin:v2.5.1",
       "category": "Agent",
       "clones": {
-        "count": 267,
-        "uniques": 128
+        "count": 278,
+        "uniques": 131
       }
     },
     {
@@ -1831,6 +1831,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -1853,23 +1870,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 14,
       "subscribers_count": 5,
       "latest": {
@@ -1882,8 +1882,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 17,
-        "uniques": 17
+        "count": 27,
+        "uniques": 19
       }
     },
     {
@@ -2012,6 +2012,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -2033,23 +2050,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 64,
       "subscribers_count": 7,
@@ -2114,8 +2114,8 @@
       "remote_images": "ghcr.io/mythicagents/poseidon:v0.0.3.19",
       "category": "Agent",
       "clones": {
-        "count": 1410,
-        "uniques": 463
+        "count": 1638,
+        "uniques": 461
       }
     },
     {
@@ -2244,6 +2244,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -2265,23 +2282,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 59,
       "subscribers_count": 11,
@@ -2335,8 +2335,8 @@
       "remote_images": "ghcr.io/mythicagents/thanatos:latest",
       "category": "Agent",
       "clones": {
-        "count": 235,
-        "uniques": 129
+        "count": 253,
+        "uniques": 135
       }
     },
     {
@@ -2459,6 +2459,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -2481,23 +2498,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 3,
       "subscribers_count": 5,
       "latest": {
@@ -2510,8 +2510,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 17,
-        "uniques": 17
+        "count": 25,
+        "uniques": 19
       }
     },
     {
@@ -2646,6 +2646,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "enabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -2668,23 +2685,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "enabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 11,
       "subscribers_count": 2,
       "latest": {
@@ -2697,8 +2697,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 49,
-        "uniques": 41
+        "count": 54,
+        "uniques": 40
       }
     },
     {
@@ -2827,6 +2827,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -2849,23 +2866,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 2,
       "subscribers_count": 3,
       "latest": {
@@ -2878,8 +2878,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 24,
-        "uniques": 24
+        "count": 29,
+        "uniques": 23
       }
     },
     {
@@ -3008,6 +3008,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -3030,23 +3047,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 25,
       "subscribers_count": 11,
       "latest": {
@@ -3059,8 +3059,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 44,
-        "uniques": 31
+        "count": 57,
+        "uniques": 36
       }
     },
     {
@@ -3185,6 +3185,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -3206,23 +3223,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 7,
       "subscribers_count": 2,
@@ -3268,8 +3268,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 25,
-        "uniques": 22
+        "count": 36,
+        "uniques": 27
       }
     },
     {
@@ -3401,6 +3401,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -3423,23 +3440,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 7,
       "subscribers_count": 5,
       "latest": {
@@ -3452,8 +3452,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 28,
-        "uniques": 25
+        "count": 36,
+        "uniques": 27
       }
     },
     {
@@ -3582,6 +3582,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -3603,23 +3620,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 6,
       "subscribers_count": 4,
@@ -3668,8 +3668,8 @@
       "remote_images": "ghcr.io/mythicagents/arachne:v0.0.1.3",
       "category": "Agent",
       "clones": {
-        "count": 89,
-        "uniques": 45
+        "count": 109,
+        "uniques": 48
       }
     },
     {
@@ -3798,6 +3798,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -3819,23 +3836,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 22,
       "subscribers_count": 3,
@@ -3872,8 +3872,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 74,
-        "uniques": 43
+        "count": 83,
+        "uniques": 46
       }
     },
     {
@@ -4149,6 +4149,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -4170,23 +4187,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 22,
       "subscribers_count": 4,
@@ -4238,8 +4238,8 @@
       "remote_images": "ghcr.io/mythicagents/xenon:latest",
       "category": "Agent",
       "clones": {
-        "count": 288,
-        "uniques": 134
+        "count": 262,
+        "uniques": 123
       }
     },
     {
@@ -4362,6 +4362,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -4384,23 +4401,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 0,
       "subscribers_count": 2,
       "latest": {
@@ -4413,8 +4413,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 19,
-        "uniques": 12
+        "count": 26,
+        "uniques": 14
       }
     },
     {
@@ -4486,13 +4486,13 @@
       "deployments_url": "https://api.github.com/repos/MythicAgents/sage/deployments",
       "created_at": "2025-04-03T20:56:26Z",
       "updated_at": "2026-12-03T18:43:32Z",
-      "pushed_at": "2026-12-08T03:47:55Z",
+      "pushed_at": "2026-12-08T16:29:58Z",
       "git_url": "git://github.com/MythicAgents/sage.git",
       "ssh_url": "git@github.com:MythicAgents/sage.git",
       "clone_url": "https://github.com/MythicAgents/sage.git",
       "svn_url": "https://github.com/MythicAgents/sage",
       "homepage": "",
-      "size": 22845,
+      "size": 23789,
       "stargazers_count": 57,
       "watchers_count": 57,
       "language": "Python",
@@ -4502,7 +4502,7 @@
       "has_wiki": true,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 7,
+      "forks_count": 8,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -4530,7 +4530,7 @@
         "python"
       ],
       "visibility": "public",
-      "forks": 7,
+      "forks": 8,
       "open_issues": 1,
       "watchers": 57,
       "default_branch": "main",
@@ -4552,6 +4552,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -4574,29 +4591,12 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
-      "network_count": 7,
+      "network_count": 8,
       "subscribers_count": 4,
       "latest": {
         "branch": "dev",
-        "commit_message": "Require full runs of the earlier checks in the 4.0.15 check\n...",
-        "commit_date": 1796699638.0,
+        "commit_message": "Give the operation lifetime check's earlier lifetime the UUI...",
+        "commit_date": 1796746484.0,
         "icon": "https://raw.githubusercontent.com/MythicAgents/sage/dev/agent_icons/sage.svg"
       },
       "metadata": {
@@ -4611,8 +4611,8 @@
       "remote_images": "ghcr.io/mythicagents/sage:0.4.0",
       "category": "Service",
       "clones": {
-        "count": 2375,
-        "uniques": 375
+        "count": 2341,
+        "uniques": 352
       }
     },
     {
@@ -4735,6 +4735,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -4756,23 +4773,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 2,
       "subscribers_count": 8,
@@ -4808,8 +4808,8 @@
       "remote_images": "",
       "category": "Service",
       "clones": {
-        "count": 16,
-        "uniques": 15
+        "count": 21,
+        "uniques": 16
       }
     },
     {
@@ -4938,6 +4938,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -4960,23 +4977,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 6,
       "subscribers_count": 5,
       "latest": {
@@ -4989,8 +4989,8 @@
       "remote_images": "ghcr.io/mythicagents/sliver:sliverapi.v0.0.0.16\nghcr.io/mythicagents/sliver:sliverimplant.v0.0.0.16",
       "category": "ExternalAgent",
       "clones": {
-        "count": 69,
-        "uniques": 28
+        "count": 84,
+        "uniques": 31
       }
     },
     {
@@ -5119,6 +5119,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -5140,23 +5157,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 15,
       "subscribers_count": 3,
@@ -5194,8 +5194,8 @@
       "remote_images": "ghcr.io/mythicagents/forge:v0.0.1.9",
       "category": "CommandAugmentation",
       "clones": {
-        "count": 242,
-        "uniques": 129
+        "count": 272,
+        "uniques": 125
       }
     },
     {
@@ -5324,6 +5324,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -5345,23 +5362,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 3,
       "subscribers_count": 2,
@@ -5397,8 +5397,8 @@
       "remote_images": "ghcr.io/mythicagents/bloodhound:v0.0.0.3",
       "category": "Service",
       "clones": {
-        "count": 26,
-        "uniques": 24
+        "count": 33,
+        "uniques": 25
       }
     },
     {
@@ -5527,6 +5527,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -5548,23 +5565,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 3,
       "subscribers_count": 1,
@@ -5600,8 +5600,8 @@
       "remote_images": "ghcr.io/mythicagents/ghostwriter:v0.0.0.5",
       "category": "Service",
       "clones": {
-        "count": 76,
-        "uniques": 45
+        "count": 104,
+        "uniques": 51
       }
     },
     {
@@ -5730,6 +5730,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -5751,23 +5768,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 2,
       "subscribers_count": 1,
@@ -5803,7 +5803,7 @@
       "remote_images": "ghcr.io/mythicagents/nemesis:v0.0.0.4",
       "category": "Service",
       "clones": {
-        "count": 34,
+        "count": 42,
         "uniques": 28
       }
     },
@@ -5933,6 +5933,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -5955,23 +5972,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 1,
       "subscribers_count": 1,
       "latest": {
@@ -5984,8 +5984,8 @@
       "remote_images": "ghcr.io/mythicagents/hydra:v0.0.1",
       "category": "Eventing",
       "clones": {
-        "count": 34,
-        "uniques": 28
+        "count": 41,
+        "uniques": 29
       }
     },
     {
@@ -6108,6 +6108,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -6129,23 +6146,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 6,
       "subscribers_count": 2,
@@ -6182,8 +6182,8 @@
       "remote_images": "ghcr.io/mythicagents/service_wrapper:v0.0.5",
       "category": "Wrapper",
       "clones": {
-        "count": 117,
-        "uniques": 74
+        "count": 138,
+        "uniques": 78
       }
     },
     {
@@ -6306,6 +6306,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -6328,23 +6345,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 8,
       "subscribers_count": 4,
       "latest": {
@@ -6357,8 +6357,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 33,
-        "uniques": 27
+        "count": 45,
+        "uniques": 31
       }
     },
     {
@@ -6487,6 +6487,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -6509,23 +6526,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 2,
       "subscribers_count": 2,
       "latest": {
@@ -6538,8 +6538,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 10,
-        "uniques": 10
+        "count": 19,
+        "uniques": 12
       }
     },
     {
@@ -6815,6 +6815,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -6836,23 +6853,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 39,
       "subscribers_count": 8,
@@ -6907,8 +6907,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 98,
-        "uniques": 49
+        "count": 102,
+        "uniques": 48
       }
     },
     {
@@ -7037,6 +7037,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -7058,23 +7075,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 1,
       "subscribers_count": 0,
@@ -7124,8 +7124,8 @@
       "remote_images": "ghcr.io/mythicagents/woopsie:v0.0.8",
       "category": "Agent",
       "clones": {
-        "count": 28,
-        "uniques": 20
+        "count": 31,
+        "uniques": 17
       }
     },
     {
@@ -7254,6 +7254,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -7275,23 +7292,6 @@
         "type": "Organization",
         "user_view_type": "public",
         "site_admin": false
-      },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
       },
       "network_count": 4,
       "subscribers_count": 1,
@@ -7343,7 +7343,7 @@
       "remote_images": "ghcr.io/mythicagents/poopsie:v0.0.23",
       "category": "Agent",
       "clones": {
-        "count": 86,
+        "count": 93,
         "uniques": 42
       }
     },
@@ -9155,6 +9155,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicAgents",
@@ -9177,23 +9194,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 2,
       "subscribers_count": 0,
       "latest": {
@@ -9206,8 +9206,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 77,
-        "uniques": 32
+        "count": 79,
+        "uniques": 33
       }
     },
     {
@@ -10519,13 +10519,13 @@
       "deployments_url": "https://api.github.com/repos/Whispergate/EmeraldStrike/deployments",
       "created_at": "2026-10-01T13:09:31Z",
       "updated_at": "2026-12-03T08:59:41Z",
-      "pushed_at": "2026-12-01T18:59:32Z",
+      "pushed_at": "2026-12-08T12:04:33Z",
       "git_url": "git://github.com/Whispergate/EmeraldStrike.git",
       "ssh_url": "git@github.com:Whispergate/EmeraldStrike.git",
       "clone_url": "https://github.com/Whispergate/EmeraldStrike.git",
       "svn_url": "https://github.com/Whispergate/EmeraldStrike",
       "homepage": "",
-      "size": 3707,
+      "size": 3868,
       "stargazers_count": 18,
       "watchers_count": 18,
       "language": "C++",
@@ -10591,8 +10591,8 @@
       "subscribers_count": 0,
       "latest": {
         "branch": "rdll-rearchitecture",
-        "commit_message": "Removed build artefacts",
-        "commit_date": 1796151570.0,
+        "commit_message": "UDRL GATE PASSED: EmeraldLdr kit loader + v2 agent live-prov...",
+        "commit_date": 1796731453.0,
         "icon": "https://raw.githubusercontent.com/Whispergate/EmeraldStrike/rdll-rearchitecture/agent_icons/emeraldstrike_logo.png"
       },
       "metadata": {},
@@ -10723,6 +10723,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -10745,23 +10762,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 19,
       "subscribers_count": 1,
       "latest": {
@@ -10773,8 +10773,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/http:v0.0.3.2",
       "clones": {
-        "count": 1687,
-        "uniques": 695
+        "count": 1922,
+        "uniques": 690
       }
     },
     {
@@ -10897,6 +10897,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -10919,23 +10936,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 4,
       "subscribers_count": 3,
       "latest": {
@@ -10947,8 +10947,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/smb:v0.1.1",
       "clones": {
-        "count": 248,
-        "uniques": 141
+        "count": 260,
+        "uniques": 137
       }
     },
     {
@@ -11071,6 +11071,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11093,23 +11110,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 5,
       "subscribers_count": 3,
       "latest": {
@@ -11121,8 +11121,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/dns:v0.0.0.8",
       "clones": {
-        "count": 97,
-        "uniques": 75
+        "count": 105,
+        "uniques": 74
       }
     },
     {
@@ -11245,6 +11245,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11267,23 +11284,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 10,
       "subscribers_count": 3,
       "latest": {
@@ -11295,8 +11295,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/websocket:v0.0.3.1",
       "clones": {
-        "count": 250,
-        "uniques": 134
+        "count": 258,
+        "uniques": 138
       }
     },
     {
@@ -11419,6 +11419,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11441,23 +11458,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 1,
       "subscribers_count": 1,
       "latest": {
@@ -11469,8 +11469,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 17,
-        "uniques": 16
+        "count": 24,
+        "uniques": 18
       }
     },
     {
@@ -11593,6 +11593,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11615,23 +11632,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 4,
       "subscribers_count": 3,
       "latest": {
@@ -11643,8 +11643,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/tcp:v0.0.0.4",
       "clones": {
-        "count": 203,
-        "uniques": 129
+        "count": 205,
+        "uniques": 127
       }
     },
     {
@@ -11767,6 +11767,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11789,23 +11806,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 6,
       "subscribers_count": 2,
       "latest": {
@@ -11817,8 +11817,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/dynamichttp:v0.0.1.6",
       "clones": {
-        "count": 47,
-        "uniques": 39
+        "count": 56,
+        "uniques": 43
       }
     },
     {
@@ -11941,6 +11941,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -11963,23 +11980,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 5,
       "subscribers_count": 1,
       "latest": {
@@ -11991,8 +11991,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 47,
-        "uniques": 39
+        "count": 55,
+        "uniques": 42
       }
     },
     {
@@ -12115,6 +12115,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -12137,23 +12154,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 7,
       "subscribers_count": 1,
       "latest": {
@@ -12165,8 +12165,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/httpx:v0.0.0.20",
       "clones": {
-        "count": 337,
-        "uniques": 222
+        "count": 340,
+        "uniques": 224
       }
     },
     {
@@ -12295,6 +12295,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -12317,23 +12334,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 7,
       "subscribers_count": 4,
       "latest": {
@@ -12345,8 +12345,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 44,
-        "uniques": 37
+        "count": 52,
+        "uniques": 39
       }
     },
     {
@@ -12469,6 +12469,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -12491,23 +12508,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 1,
       "subscribers_count": 2,
       "latest": {
@@ -12519,8 +12519,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 47,
-        "uniques": 39
+        "count": 53,
+        "uniques": 40
       }
     },
     {
@@ -12649,6 +12649,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -12671,23 +12688,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 9,
       "subscribers_count": 1,
       "latest": {
@@ -12699,8 +12699,8 @@
       "category": "Webhook",
       "remote_images": "ghcr.io/mythicc2profiles/basic_webhook:v0.0.14",
       "clones": {
-        "count": 56,
-        "uniques": 48
+        "count": 66,
+        "uniques": 54
       }
     },
     {
@@ -12829,6 +12829,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -12851,23 +12868,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 5,
       "subscribers_count": 1,
       "latest": {
@@ -12879,8 +12879,8 @@
       "category": "Logger",
       "remote_images": "ghcr.io/mythicc2profiles/basic_logger:v0.0.8",
       "clones": {
-        "count": 99,
-        "uniques": 88
+        "count": 103,
+        "uniques": 89
       }
     },
     {
@@ -13009,6 +13009,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -13031,23 +13048,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 0,
       "subscribers_count": 0,
       "latest": {
@@ -13059,8 +13059,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/basic_auth_providers:v0.0.4",
       "clones": {
-        "count": 32,
-        "uniques": 30
+        "count": 42,
+        "uniques": 35
       }
     },
     {
@@ -13189,6 +13189,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -13211,23 +13228,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 0,
       "subscribers_count": 0,
       "latest": {
@@ -13239,8 +13239,8 @@
       "category": "Browser",
       "remote_images": "ghcr.io/mythicc2profiles/registry_browser:v0.0.1.1",
       "clones": {
-        "count": 20,
-        "uniques": 17
+        "count": 24,
+        "uniques": 18
       }
     },
     {
@@ -13363,6 +13363,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -13385,23 +13402,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 2,
       "subscribers_count": 0,
       "latest": {
@@ -13413,8 +13413,8 @@
       "category": "Browser",
       "remote_images": "ghcr.io/mythicc2profiles/ldap_browser:v0.0.2",
       "clones": {
-        "count": 22,
-        "uniques": 17
+        "count": 26,
+        "uniques": 18
       }
     },
     {
@@ -13971,6 +13971,23 @@
       "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
       "merge_commit_message": "PR_TITLE",
       "merge_commit_title": "MERGE_MESSAGE",
+      "security_and_analysis": {
+        "secret_scanning": {
+          "status": "disabled"
+        },
+        "secret_scanning_push_protection": {
+          "status": "disabled"
+        },
+        "dependabot_security_updates": {
+          "status": "disabled"
+        },
+        "secret_scanning_non_provider_patterns": {
+          "status": "disabled"
+        },
+        "secret_scanning_validity_checks": {
+          "status": "disabled"
+        }
+      },
       "custom_properties": {},
       "organization": {
         "login": "MythicC2Profiles",
@@ -13993,23 +14010,6 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "security_and_analysis": {
-        "secret_scanning": {
-          "status": "disabled"
-        },
-        "secret_scanning_push_protection": {
-          "status": "disabled"
-        },
-        "dependabot_security_updates": {
-          "status": "disabled"
-        },
-        "secret_scanning_non_provider_patterns": {
-          "status": "disabled"
-        },
-        "secret_scanning_validity_checks": {
-          "status": "disabled"
-        }
-      },
       "network_count": 1,
       "subscribers_count": 0,
       "latest": {
@@ -14021,8 +14021,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/oidc_auth_provider:v0.0.1",
       "clones": {
-        "count": 7,
-        "uniques": 5
+        "count": 14,
+        "uniques": 8
       }
     },
     {
