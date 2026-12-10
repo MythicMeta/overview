@@ -458,8 +458,8 @@
       "remote_images": "ghcr.io/mythicagents/apollo:v0.0.1.22",
       "category": "Agent",
       "clones": {
-        "count": 1204,
-        "uniques": 624
+        "count": 1207,
+        "uniques": 615
       }
     },
     {
@@ -4486,13 +4486,13 @@
       "deployments_url": "https://api.github.com/repos/MythicAgents/sage/deployments",
       "created_at": "2025-04-03T20:56:26Z",
       "updated_at": "2026-12-03T18:43:32Z",
-      "pushed_at": "2026-12-08T16:29:58Z",
+      "pushed_at": "2026-12-10T13:05:00Z",
       "git_url": "git://github.com/MythicAgents/sage.git",
       "ssh_url": "git@github.com:MythicAgents/sage.git",
       "clone_url": "https://github.com/MythicAgents/sage.git",
       "svn_url": "https://github.com/MythicAgents/sage",
       "homepage": "",
-      "size": 23789,
+      "size": 24532,
       "stargazers_count": 57,
       "watchers_count": 57,
       "language": "Python",
@@ -4595,8 +4595,8 @@
       "subscribers_count": 4,
       "latest": {
         "branch": "dev",
-        "commit_message": "Give the operation lifetime check's earlier lifetime the UUI...",
-        "commit_date": 1796746484.0,
+        "commit_message": "Let the B2 ranking report read the A/A gate on the all-item ...",
+        "commit_date": 1796785493.0,
         "icon": "https://raw.githubusercontent.com/MythicAgents/sage/dev/agent_icons/sage.svg"
       },
       "metadata": {
@@ -10519,13 +10519,13 @@
       "deployments_url": "https://api.github.com/repos/Whispergate/EmeraldStrike/deployments",
       "created_at": "2026-10-01T13:09:31Z",
       "updated_at": "2026-12-03T08:59:41Z",
-      "pushed_at": "2026-12-08T12:04:33Z",
+      "pushed_at": "2026-12-09T13:50:00Z",
       "git_url": "git://github.com/Whispergate/EmeraldStrike.git",
       "ssh_url": "git@github.com:Whispergate/EmeraldStrike.git",
       "clone_url": "https://github.com/Whispergate/EmeraldStrike.git",
       "svn_url": "https://github.com/Whispergate/EmeraldStrike",
       "homepage": "",
-      "size": 3868,
+      "size": 3904,
       "stargazers_count": 18,
       "watchers_count": 18,
       "language": "C++",
@@ -10591,8 +10591,8 @@
       "subscribers_count": 0,
       "latest": {
         "branch": "rdll-rearchitecture",
-        "commit_message": "UDRL GATE PASSED: EmeraldLdr kit loader + v2 agent live-prov...",
-        "commit_date": 1796731453.0,
+        "commit_message": "P5 v4 container: pin mythic_container==0.2.11rc5, expose sem...",
+        "commit_date": 1796823849.0,
         "icon": "https://raw.githubusercontent.com/Whispergate/EmeraldStrike/rdll-rearchitecture/agent_icons/emeraldstrike_logo.png"
       },
       "metadata": {},
