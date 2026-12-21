@@ -218,7 +218,7 @@
       "remote_images": "ghcr.io/mythicagents/apfell:v0.0.2.5",
       "category": "Agent",
       "clones": {
-        "count": 706,
+        "count": 710,
         "uniques": 157
       }
     },
@@ -458,8 +458,8 @@
       "remote_images": "ghcr.io/mythicagents/apollo:v0.0.1.22",
       "category": "Agent",
       "clones": {
-        "count": 1124,
-        "uniques": 588
+        "count": 1134,
+        "uniques": 592
       }
     },
     {
@@ -531,13 +531,13 @@
       "deployments_url": "https://api.github.com/repos/MythicAgents/Athena/deployments",
       "created_at": "2022-01-24T20:44:38Z",
       "updated_at": "2026-10-30T16:09:57Z",
-      "pushed_at": "2026-12-20T04:01:04Z",
+      "pushed_at": "2026-12-21T03:15:55Z",
       "git_url": "git://github.com/MythicAgents/Athena.git",
       "ssh_url": "git@github.com:MythicAgents/Athena.git",
       "clone_url": "https://github.com/MythicAgents/Athena.git",
       "svn_url": "https://github.com/MythicAgents/Athena",
       "homepage": null,
-      "size": 24591,
+      "size": 24955,
       "stargazers_count": 227,
       "watchers_count": 227,
       "language": "C",
@@ -631,8 +631,8 @@
       "subscribers_count": 4,
       "latest": {
         "branch": "structured-output",
-        "commit_message": "Remove NativeAOT and improve trimming",
-        "commit_date": 1797739259.0,
+        "commit_message": "Merge branch 'structured-output' of https://github.com/Mythi...",
+        "commit_date": 1797822951.0,
         "icon": "https://raw.githubusercontent.com/MythicAgents/Athena/structured-output/agent_icons/athena.svg"
       },
       "metadata": {
@@ -703,8 +703,8 @@
       "remote_images": "ghcr.io/mythicagents/athena:v2.2.4",
       "category": "Agent",
       "clones": {
-        "count": 545,
-        "uniques": 244
+        "count": 615,
+        "uniques": 278
       }
     },
     {
@@ -927,8 +927,8 @@
       "remote_images": "ghcr.io/mythicagents/freyja:v0.0.1.00",
       "category": "Agent",
       "clones": {
-        "count": 105,
-        "uniques": 64
+        "count": 109,
+        "uniques": 67
       }
     },
     {
@@ -1283,8 +1283,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 63,
-        "uniques": 37
+        "count": 60,
+        "uniques": 36
       }
     },
     {
@@ -1458,8 +1458,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 296,
-        "uniques": 156
+        "count": 290,
+        "uniques": 150
       }
     },
     {
@@ -1531,13 +1531,13 @@
       "deployments_url": "https://api.github.com/repos/MythicAgents/merlin/deployments",
       "created_at": "2021-01-25T12:36:46Z",
       "updated_at": "2026-12-15T22:06:01Z",
-      "pushed_at": "2026-12-12T22:30:25Z",
+      "pushed_at": "2026-12-20T16:50:54Z",
       "git_url": "git://github.com/MythicAgents/merlin.git",
       "ssh_url": "git@github.com:MythicAgents/merlin.git",
       "clone_url": "https://github.com/MythicAgents/merlin.git",
       "svn_url": "https://github.com/MythicAgents/merlin",
       "homepage": null,
-      "size": 679,
+      "size": 681,
       "stargazers_count": 122,
       "watchers_count": 122,
       "language": "Go",
@@ -1551,7 +1551,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 4,
+      "open_issues_count": 3,
       "license": {
         "key": "gpl-3.0",
         "name": "GNU General Public License v3.0",
@@ -1567,7 +1567,7 @@
       "topics": [],
       "visibility": "public",
       "forks": 19,
-      "open_issues": 4,
+      "open_issues": 3,
       "watchers": 122,
       "default_branch": "main",
       "permissions": {
@@ -1639,10 +1639,10 @@
       "network_count": 19,
       "subscribers_count": 5,
       "latest": {
-        "branch": "dependabot/go_module...",
-        "commit_message": "Bump github.com/klauspost/compress in /Payload_Type/merlin/a...",
-        "commit_date": 1797114624.0,
-        "icon": "https://raw.githubusercontent.com/MythicAgents/merlin/dependabot/go_modules/Payload_Type/merlin/agent/github.com/klauspost/compress-1.20.2/agent_icons/merlin.svg"
+        "branch": "dev",
+        "commit_message": "Update Mythic container dependencies to clear vulnerabilitie...",
+        "commit_date": 1797784110.0,
+        "icon": "https://raw.githubusercontent.com/MythicAgents/merlin/dev/agent_icons/merlin.svg"
       },
       "metadata": {
         "mythic_version": "3.3",
@@ -1707,7 +1707,7 @@
       "remote_images": "ghcr.io/mythicagents/merlin:v2.5.1",
       "category": "Agent",
       "clones": {
-        "count": 241,
+        "count": 240,
         "uniques": 148
       }
     },
@@ -1882,8 +1882,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 43,
-        "uniques": 31
+        "count": 45,
+        "uniques": 33
       }
     },
     {
@@ -2114,8 +2114,8 @@
       "remote_images": "ghcr.io/mythicagents/poseidon:v0.0.3.19",
       "category": "Agent",
       "clones": {
-        "count": 1270,
-        "uniques": 492
+        "count": 1202,
+        "uniques": 478
       }
     },
     {
@@ -2335,8 +2335,8 @@
       "remote_images": "ghcr.io/mythicagents/thanatos:latest",
       "category": "Agent",
       "clones": {
-        "count": 366,
-        "uniques": 188
+        "count": 373,
+        "uniques": 192
       }
     },
     {
@@ -2697,8 +2697,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 76,
-        "uniques": 47
+        "count": 81,
+        "uniques": 50
       }
     },
     {
@@ -3059,8 +3059,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 79,
-        "uniques": 56
+        "count": 78,
+        "uniques": 55
       }
     },
     {
@@ -3268,8 +3268,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 45,
-        "uniques": 30
+        "count": 46,
+        "uniques": 31
       }
     },
     {
@@ -3452,8 +3452,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 55,
-        "uniques": 43
+        "count": 60,
+        "uniques": 46
       }
     },
     {
@@ -3668,8 +3668,8 @@
       "remote_images": "ghcr.io/mythicagents/arachne:v0.0.1.3",
       "category": "Agent",
       "clones": {
-        "count": 171,
-        "uniques": 75
+        "count": 173,
+        "uniques": 77
       }
     },
     {
@@ -3872,8 +3872,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 97,
-        "uniques": 62
+        "count": 101,
+        "uniques": 65
       }
     },
     {
@@ -4238,8 +4238,8 @@
       "remote_images": "ghcr.io/mythicagents/xenon:latest",
       "category": "Agent",
       "clones": {
-        "count": 314,
-        "uniques": 203
+        "count": 307,
+        "uniques": 207
       }
     },
     {
@@ -4413,8 +4413,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 31,
-        "uniques": 18
+        "count": 32,
+        "uniques": 19
       }
     },
     {
@@ -4485,16 +4485,16 @@
       "releases_url": "https://api.github.com/repos/MythicAgents/sage/releases{/id}",
       "deployments_url": "https://api.github.com/repos/MythicAgents/sage/deployments",
       "created_at": "2025-04-03T20:56:26Z",
-      "updated_at": "2026-12-16T23:56:18Z",
-      "pushed_at": "2026-12-20T03:13:04Z",
+      "updated_at": "2026-12-21T02:28:10Z",
+      "pushed_at": "2026-12-20T13:15:25Z",
       "git_url": "git://github.com/MythicAgents/sage.git",
       "ssh_url": "git@github.com:MythicAgents/sage.git",
       "clone_url": "https://github.com/MythicAgents/sage.git",
       "svn_url": "https://github.com/MythicAgents/sage",
       "homepage": "",
-      "size": 15799,
-      "stargazers_count": 59,
-      "watchers_count": 59,
+      "size": 15823,
+      "stargazers_count": 64,
+      "watchers_count": 64,
       "language": "Python",
       "has_issues": true,
       "has_projects": true,
@@ -4532,7 +4532,7 @@
       "visibility": "public",
       "forks": 9,
       "open_issues": 1,
-      "watchers": 59,
+      "watchers": 64,
       "default_branch": "main",
       "permissions": {
         "admin": true,
@@ -4595,8 +4595,8 @@
       "subscribers_count": 4,
       "latest": {
         "branch": "dev",
-        "commit_message": "Find the container-path check's choosing call in any command...",
-        "commit_date": 1797732332.0,
+        "commit_message": "Word the battery run-validity lesson precisely\n\nCollection c...",
+        "commit_date": 1797755253.0,
         "icon": "https://raw.githubusercontent.com/MythicAgents/sage/dev/agent_icons/sage.svg"
       },
       "metadata": {
@@ -4611,8 +4611,8 @@
       "remote_images": "ghcr.io/mythicagents/sage:0.5.0",
       "category": "Service",
       "clones": {
-        "count": 1481,
-        "uniques": 347
+        "count": 1614,
+        "uniques": 342
       }
     },
     {
@@ -4808,8 +4808,8 @@
       "remote_images": "",
       "category": "Service",
       "clones": {
-        "count": 30,
-        "uniques": 21
+        "count": 33,
+        "uniques": 24
       }
     },
     {
@@ -4989,8 +4989,8 @@
       "remote_images": "ghcr.io/mythicagents/sliver:sliverapi.v0.0.0.16\nghcr.io/mythicagents/sliver:sliverimplant.v0.0.0.16",
       "category": "ExternalAgent",
       "clones": {
-        "count": 78,
-        "uniques": 39
+        "count": 81,
+        "uniques": 42
       }
     },
     {
@@ -5194,8 +5194,8 @@
       "remote_images": "ghcr.io/mythicagents/forge:v0.0.1.9",
       "category": "CommandAugmentation",
       "clones": {
-        "count": 425,
-        "uniques": 162
+        "count": 419,
+        "uniques": 160
       }
     },
     {
@@ -5397,8 +5397,8 @@
       "remote_images": "ghcr.io/mythicagents/bloodhound:v0.0.0.3",
       "category": "Service",
       "clones": {
-        "count": 49,
-        "uniques": 35
+        "count": 50,
+        "uniques": 36
       }
     },
     {
@@ -5600,8 +5600,8 @@
       "remote_images": "ghcr.io/mythicagents/ghostwriter:v0.0.0.5",
       "category": "Service",
       "clones": {
-        "count": 123,
-        "uniques": 55
+        "count": 125,
+        "uniques": 58
       }
     },
     {
@@ -5803,8 +5803,8 @@
       "remote_images": "ghcr.io/mythicagents/nemesis:v0.0.0.4",
       "category": "Service",
       "clones": {
-        "count": 53,
-        "uniques": 39
+        "count": 54,
+        "uniques": 40
       }
     },
     {
@@ -6182,8 +6182,8 @@
       "remote_images": "ghcr.io/mythicagents/service_wrapper:v0.0.5",
       "category": "Wrapper",
       "clones": {
-        "count": 219,
-        "uniques": 96
+        "count": 220,
+        "uniques": 97
       }
     },
     {
@@ -6357,8 +6357,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 67,
-        "uniques": 49
+        "count": 66,
+        "uniques": 51
       }
     },
     {
@@ -6538,8 +6538,8 @@
       "remote_images": "",
       "category": "Wrapper",
       "clones": {
-        "count": 32,
-        "uniques": 23
+        "count": 37,
+        "uniques": 27
       }
     },
     {
@@ -6907,8 +6907,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 153,
-        "uniques": 81
+        "count": 209,
+        "uniques": 83
       }
     },
     {
@@ -7124,8 +7124,8 @@
       "remote_images": "ghcr.io/mythicagents/woopsie:v0.0.8",
       "category": "Agent",
       "clones": {
-        "count": 39,
-        "uniques": 29
+        "count": 43,
+        "uniques": 33
       }
     },
     {
@@ -7343,8 +7343,8 @@
       "remote_images": "ghcr.io/mythicagents/poopsie:v0.0.23",
       "category": "Agent",
       "clones": {
-        "count": 166,
-        "uniques": 59
+        "count": 165,
+        "uniques": 60
       }
     },
     {
@@ -7432,7 +7432,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 24,
+      "forks_count": 25,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -7458,7 +7458,7 @@
         "redteam"
       ],
       "visibility": "public",
-      "forks": 24,
+      "forks": 25,
       "open_issues": 0,
       "watchers": 254,
       "default_branch": "main",
@@ -7491,7 +7491,7 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "network_count": 24,
+      "network_count": 25,
       "subscribers_count": 0,
       "latest": {
         "branch": "Mythic-v4.0.0",
@@ -8808,7 +8808,7 @@
       "releases_url": "https://api.github.com/repos/ZZ0R0/Proteus/releases{/id}",
       "deployments_url": "https://api.github.com/repos/ZZ0R0/Proteus/deployments",
       "created_at": "2026-04-25T10:00:20Z",
-      "updated_at": "2026-11-05T21:01:40Z",
+      "updated_at": "2026-12-20T04:30:07Z",
       "pushed_at": "2026-05-13T23:34:01Z",
       "git_url": "git://github.com/ZZ0R0/Proteus.git",
       "ssh_url": "git@github.com:ZZ0R0/Proteus.git",
@@ -8816,8 +8816,8 @@
       "svn_url": "https://github.com/ZZ0R0/Proteus",
       "homepage": null,
       "size": 353,
-      "stargazers_count": 75,
-      "watchers_count": 75,
+      "stargazers_count": 76,
+      "watchers_count": 76,
       "language": "Rust",
       "has_issues": true,
       "has_projects": true,
@@ -8857,7 +8857,7 @@
       "visibility": "public",
       "forks": 7,
       "open_issues": 0,
-      "watchers": 75,
+      "watchers": 76,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -8950,7 +8950,7 @@
       "releases_url": "https://api.github.com/repos/Whispergate/Sphinx/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Whispergate/Sphinx/deployments",
       "created_at": "2026-05-31T17:08:24Z",
-      "updated_at": "2026-10-30T16:13:01Z",
+      "updated_at": "2026-12-20T05:51:40Z",
       "pushed_at": "2026-12-15T15:19:58Z",
       "git_url": "git://github.com/Whispergate/Sphinx.git",
       "ssh_url": "git@github.com:Whispergate/Sphinx.git",
@@ -8958,8 +8958,8 @@
       "svn_url": "https://github.com/Whispergate/Sphinx",
       "homepage": "",
       "size": 77,
-      "stargazers_count": 21,
-      "watchers_count": 21,
+      "stargazers_count": 22,
+      "watchers_count": 22,
       "language": "Python",
       "has_issues": true,
       "has_projects": true,
@@ -8967,7 +8967,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 0,
+      "forks_count": 1,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -8986,9 +8986,9 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 0,
+      "forks": 1,
       "open_issues": 0,
-      "watchers": 21,
+      "watchers": 22,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -9019,7 +9019,7 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "network_count": 0,
+      "network_count": 1,
       "subscribers_count": 0,
       "latest": {
         "branch": "Mythic-v4.0.0",
@@ -9206,8 +9206,8 @@
       "remote_images": "",
       "category": "Agent",
       "clones": {
-        "count": 76,
-        "uniques": 37
+        "count": 77,
+        "uniques": 38
       }
     },
     {
@@ -10393,7 +10393,7 @@
       "releases_url": "https://api.github.com/repos/Whispergate/EmeraldStrike/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Whispergate/EmeraldStrike/deployments",
       "created_at": "2026-10-01T13:09:31Z",
-      "updated_at": "2026-12-18T17:02:43Z",
+      "updated_at": "2026-12-20T05:54:32Z",
       "pushed_at": "2026-12-09T13:50:00Z",
       "git_url": "git://github.com/Whispergate/EmeraldStrike.git",
       "ssh_url": "git@github.com:Whispergate/EmeraldStrike.git",
@@ -10401,8 +10401,8 @@
       "svn_url": "https://github.com/Whispergate/EmeraldStrike",
       "homepage": "",
       "size": 3904,
-      "stargazers_count": 21,
-      "watchers_count": 21,
+      "stargazers_count": 22,
+      "watchers_count": 22,
       "language": "C++",
       "has_issues": true,
       "has_projects": true,
@@ -10410,7 +10410,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 1,
+      "forks_count": 2,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -10429,9 +10429,9 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 1,
+      "forks": 2,
       "open_issues": 0,
-      "watchers": 21,
+      "watchers": 22,
       "default_branch": "main",
       "permissions": {
         "admin": false,
@@ -10462,7 +10462,7 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "network_count": 1,
+      "network_count": 2,
       "subscribers_count": 0,
       "latest": {
         "branch": "rdll-rearchitecture",
@@ -10648,8 +10648,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/http:v0.0.3.2",
       "clones": {
-        "count": 1714,
-        "uniques": 749
+        "count": 1708,
+        "uniques": 747
       }
     },
     {
@@ -10822,8 +10822,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/smb:v0.1.1",
       "clones": {
-        "count": 395,
-        "uniques": 190
+        "count": 403,
+        "uniques": 198
       }
     },
     {
@@ -10996,8 +10996,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/dns:v0.0.0.8",
       "clones": {
-        "count": 160,
-        "uniques": 105
+        "count": 164,
+        "uniques": 109
       }
     },
     {
@@ -11171,7 +11171,7 @@
       "remote_images": "ghcr.io/mythicc2profiles/websocket:v0.0.3.1",
       "clones": {
         "count": 337,
-        "uniques": 185
+        "uniques": 187
       }
     },
     {
@@ -11344,8 +11344,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 34,
-        "uniques": 27
+        "count": 35,
+        "uniques": 28
       }
     },
     {
@@ -11518,8 +11518,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/tcp:v0.0.0.4",
       "clones": {
-        "count": 224,
-        "uniques": 153
+        "count": 226,
+        "uniques": 158
       }
     },
     {
@@ -11692,8 +11692,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/dynamichttp:v0.0.1.6",
       "clones": {
-        "count": 99,
-        "uniques": 57
+        "count": 101,
+        "uniques": 59
       }
     },
     {
@@ -11866,8 +11866,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 54,
-        "uniques": 43
+        "count": 55,
+        "uniques": 44
       }
     },
     {
@@ -12040,8 +12040,8 @@
       "category": "C2",
       "remote_images": "ghcr.io/mythicc2profiles/httpx:v0.0.0.20",
       "clones": {
-        "count": 384,
-        "uniques": 244
+        "count": 395,
+        "uniques": 251
       }
     },
     {
@@ -12220,8 +12220,8 @@
       "category": "C2",
       "remote_images": "",
       "clones": {
-        "count": 92,
-        "uniques": 39
+        "count": 94,
+        "uniques": 41
       }
     },
     {
@@ -12395,7 +12395,7 @@
       "remote_images": "",
       "clones": {
         "count": 76,
-        "uniques": 54
+        "uniques": 53
       }
     },
     {
@@ -12574,8 +12574,8 @@
       "category": "Webhook",
       "remote_images": "ghcr.io/mythicc2profiles/basic_webhook:v0.0.14",
       "clones": {
-        "count": 84,
-        "uniques": 64
+        "count": 85,
+        "uniques": 65
       }
     },
     {
@@ -12754,8 +12754,8 @@
       "category": "Logger",
       "remote_images": "ghcr.io/mythicc2profiles/basic_logger:v0.0.8",
       "clones": {
-        "count": 106,
-        "uniques": 88
+        "count": 107,
+        "uniques": 89
       }
     },
     {
@@ -12934,8 +12934,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/basic_auth_providers:v0.0.4",
       "clones": {
-        "count": 47,
-        "uniques": 40
+        "count": 48,
+        "uniques": 41
       }
     },
     {
@@ -13114,8 +13114,8 @@
       "category": "Browser",
       "remote_images": "ghcr.io/mythicc2profiles/registry_browser:v0.0.1.1",
       "clones": {
-        "count": 31,
-        "uniques": 24
+        "count": 33,
+        "uniques": 26
       }
     },
     {
@@ -13289,7 +13289,7 @@
       "remote_images": "ghcr.io/mythicc2profiles/ldap_browser:v0.0.2",
       "clones": {
         "count": 34,
-        "uniques": 26
+        "uniques": 27
       }
     },
     {
@@ -13896,8 +13896,8 @@
       "category": "Auth",
       "remote_images": "ghcr.io/mythicc2profiles/oidc_auth_provider:v0.0.1",
       "clones": {
-        "count": 15,
-        "uniques": 10
+        "count": 17,
+        "uniques": 12
       }
     },
     {
@@ -13968,7 +13968,7 @@
       "releases_url": "https://api.github.com/repos/Whispergate/lldp/releases{/id}",
       "deployments_url": "https://api.github.com/repos/Whispergate/lldp/deployments",
       "created_at": "2026-08-20T05:58:18Z",
-      "updated_at": "2026-11-16T06:22:42Z",
+      "updated_at": "2026-12-20T08:05:00Z",
       "pushed_at": "2026-08-20T07:42:37Z",
       "git_url": "git://github.com/Whispergate/lldp.git",
       "ssh_url": "git@github.com:Whispergate/lldp.git",
@@ -13976,8 +13976,8 @@
       "svn_url": "https://github.com/Whispergate/lldp",
       "homepage": "",
       "size": 19,
-      "stargazers_count": 24,
-      "watchers_count": 24,
+      "stargazers_count": 25,
+      "watchers_count": 25,
       "language": "Python",
       "has_issues": true,
       "has_projects": true,
@@ -14011,7 +14011,7 @@
       "visibility": "public",
       "forks": 3,
       "open_issues": 0,
-      "watchers": 24,
+      "watchers": 25,
       "default_branch": "main",
       "permissions": {
         "admin": false,
